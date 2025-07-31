@@ -16,7 +16,7 @@ What does it do: Allows to modify flags of selected user.
 
 Requieres: Permission to `Manage Bans` or `Administrator`
 
-Usage: `!modflags <user> <amount> <keyword_optional>
+Usage: `!modflags <user> <amount> <keyword_optional>`
 
 
 Replace `<user>` with either ***user ping*** or ***user id***, replace `<amount>` with how you wanna modify the flags (for example 1 will add one flag count and -1 will remove one count). `<keyword_optional>` is well - optional. If you want to modify count for specific word then just say it and you'll be good to go
