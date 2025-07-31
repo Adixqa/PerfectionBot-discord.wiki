@@ -9,7 +9,7 @@ python3 -m pip install --upgrade google-api-python-client
 python3 -m pip install --upgrade rapidfuzz
 ```
 
-# Setup
+# Set Values
 Go to `config` and open `conf.yml` - set all the values there.
 Then on your hosting machine/service you need to run outside the root folder `python3 -m PerfectionBot.main`
 
