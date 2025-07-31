@@ -14,7 +14,7 @@ Replace `<insert_user_here>` with either `all` which will list all users that ar
 
 What does it do: Allows to modify flags of selected user.
 
-Requieres: `Administrator`
+Requieres: Permission to `Manage Bans` or `Administrator`
 
 Usage: `!modflags <user> <amount> <keyword_optional>
 
