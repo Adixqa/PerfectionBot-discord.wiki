@@ -28,7 +28,7 @@ Replace `<amount>` with the number of messages you wanna delete for example `!cl
 # ping
 
 What does it do: Returns ping. Can be good way to check if bot is online/responsive. If bot doesn't respond it means something is wrong.
-Requieres: Permission to `Use Slash Commands`
+Requieres: `None` - anyone can use it
 Usage: `!ping`
 
 
