@@ -1,12 +1,15 @@
-#Dependencies
+# Dependencies
 Make sure you have the latest python version! (python3)
 Run all of this to get all the latest needed libraries for this project
 
 ```bash
-python3 -m pip install --upgrade pip
+python3 -m pip install --upgrade pip #DON'T DO THIS IF YOUR LINUX DISTRO NEEDS TO USE SPECIFIC PYTHON VERSION!!!
 python3 -m pip install --upgrade discord.py
 python3 -m pip install --upgrade google-api-python-client
 python3 -m pip install --upgrade rapidfuzz
+python3 -m pip install --upgrade wordfreq
+python3 -m pip install --upgrade pyaml
+python3 -m pip install --upgrade signal
 ```
 
 # Set Values
