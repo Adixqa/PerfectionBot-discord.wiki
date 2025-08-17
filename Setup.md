@@ -9,7 +9,6 @@ python3 -m pip install --upgrade google-api-python-client
 python3 -m pip install --upgrade rapidfuzz
 python3 -m pip install --upgrade wordfreq
 python3 -m pip install --upgrade pyaml
-python3 -m pip install --upgrade signal
 ```
 
 # Set Values
