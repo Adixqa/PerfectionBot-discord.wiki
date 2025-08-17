@@ -52,6 +52,24 @@ Requieres: `Administrator`
 Usage: `!resetver`
 
 
+# status
+
+What does it do: Is a new better alternative to ping command, which returns more detailed info about bot's status.
+
+Requieres: `None`
+
+Usage: `!status`
+
+
+# reboot
+
+What does it do: Restarts bot
+
+Requieres: `Bot Manager` role - you can set the role's id in `conf.yml` at `roles/bot_manager_ID`
+
+Usage: `!reboot`
+
+
 # Special Commands
 
 `confirm` - confirms the punishment for user on lockdown
