@@ -16,10 +16,10 @@ What does it do: Allows to modify flags of selected user.
 
 Requieres: Permission to `Manage Bans` or `Administrator`
 
-Usage: `!modflags <user> <amount> <keyword_optional>`
+Usage: `!modflags <user> <amount>`
 
 
-Replace `<user>` with either ***user ping*** or ***user id***, replace `<amount>` with how you wanna modify the flags (for example 1 will add one flag count and -1 will remove one count). `<keyword_optional>` is well - optional. If you want to modify count for specific word then just say it and you'll be good to go
+Replace `<user>` with either ***user ping*** or ***user id***, replace `<amount>` with how you wanna modify the flags (for example 1 will add one flag count and -1 will remove one)
 
 
 # clear
@@ -34,6 +34,54 @@ Usage: `!clear <amount>`
 Replace `<amount>` with the number of messages you wanna delete for example `!clear 10`
 
 
+# mute
+
+What does it do: Mutes selected member.
+
+Requieres: Permission to `Manage Members`
+
+Usage: `!mute <user> <duration> <reason>`
+
+
+Replace `<user>` with mention or user ID (reccomended). Replace `<duration>` with how much the timeout should last (in seconds). `<reason>` is an optional value, replace with reason for timeout which will be passed to muted user and to logs.
+
+
+# unmute
+
+What does it do: Removes mute from a selected user if they have one.
+
+Requieres: Permission to `Manage Members`
+
+Usage: `!unmute <user>`
+
+
+Replace user with mention or ID.
+
+
+# kick
+
+What does it do: Kicks a member.
+
+Requieres: Permission to `Kick Members`
+
+Usage: `!kick <user> <reason>`
+
+
+Replace <user> with mention or ID. <reason> is optional.
+
+
+# ban
+
+What does it do: Bans a member.
+
+Requieres: Permission to `Ban Members`
+
+Usage: `!ban <user> <reason>`
+
+
+Replace <user> with mention or ID. <reason> server same purpose.
+
+
 # ping
 
 What does it do: Returns ping. Can be good way to check if bot is online/responsive. If bot doesn't respond it means something is wrong.
@@ -41,6 +89,18 @@ What does it do: Returns ping. Can be good way to check if bot is online/respons
 Requieres: `None` - anyone can use it
 
 Usage: `!ping`
+
+
+# lvl
+
+What does it do: Tells level of a user.
+
+Requieres: `None` - anyone can use it
+
+Usage: `!lvl <user>`
+
+
+<user> is an optional parameter. If not present will display your level. Can be replaced with user mention or ID.
 
 
 # resetver
