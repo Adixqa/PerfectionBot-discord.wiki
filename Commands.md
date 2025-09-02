@@ -130,6 +130,15 @@ Requieres: `Bot Manager` role - you can set the role's id in `conf.yml` at `role
 Usage: `!reboot`
 
 
+# synclevels
+
+What does it do: Gives everyone according roles to their level. Use if updated the roles were updated or bot was offline. Operation might take time.
+
+Requieres: `Bot Manager` role.
+
+Usage: `!synclevels`
+
+
 # Special Commands
 
 `confirm` - confirms the punishment for user on lockdown
