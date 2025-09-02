@@ -10,7 +10,7 @@ python3 -m pip install --upgrade rapidfuzz
 python3 -m pip install --upgrade wordfreq
 python3 -m pip install --upgrade pyaml
 python3 -m pip install --upgrade psutils
-python3 -m pip install --upgrade spancy
+python3 -m pip install --upgrade spacy
 python3 -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
 ```
 
