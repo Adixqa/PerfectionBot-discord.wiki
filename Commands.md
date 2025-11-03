@@ -1,7 +1,5 @@
 # PerfectionBot — Commands (slash / tree commands)
 
-> This page is formatted for a GitHub Wiki (GFM). Copy-paste the content below into a wiki page to keep the same look as the legacy documentation.
-
 ---
 
 ## Notes (general)
