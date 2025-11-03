@@ -139,7 +139,7 @@
 
 ## /stop
 **What does it do:** Shuts down the bot process on the host. (Host must restart the process.)  
-**Requires:** `Administrator`.  
+**Requires:** `Administrator` or `Bot Manager`.  
 **Usage:**  
 /stop
 
