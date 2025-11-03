@@ -186,6 +186,8 @@
 ---
 
 ## Quick summary
+
+```
 /flags [user]              — show flags for a user or all flagged members (Ban Members)
 /modflags <user> <amount>  — modify flags (Ban Members)
 /confirm                   — confirm a lockdown punishment (Ban Members)
@@ -203,3 +205,4 @@
 /senddm                    — modal to DM single user or broadcast (Administrator)
 /watchdog status           — show host/system status (public)
 /watchdog reboot           — restart the bot (Bot Manager / owner)
+```
