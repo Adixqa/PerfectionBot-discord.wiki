@@ -12,7 +12,10 @@ python3 -m pip install --upgrade pyaml
 python3 -m pip install --upgrade psutil
 python3 -m pip install --upgrade spacy
 python3 -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+python3 -m pip install numpy
 ```
+
+If you're gonna use welcoming feature, make sure your OS has `ffmpeg` installed and accesible via `PATH`
 
 # Set Values
 Go to `config` and open `conf.yml` - set all the values there.
